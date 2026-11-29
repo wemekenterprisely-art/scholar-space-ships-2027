@@ -61,7 +61,7 @@
       "errors": 0
     },
     "profellow": {
-      "fetched": 0,
+      "fetched": 9,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 256,
-    "candidates": 195,
-    "rejected": 61
+    "fetched": 265,
+    "candidates": 194,
+    "rejected": 71
   },
   "timings": {
     "excel": 1.0,
-    "total": 108.2
+    "total": 118.8
   }
 }
