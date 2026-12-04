@@ -46,7 +46,7 @@
       "errors": 0
     },
     "linkedin-jobs": {
-      "fetched": 30,
+      "fetched": 20,
       "matches": 0,
       "errors": 0
     },
@@ -71,7 +71,7 @@
       "errors": 0
     },
     "daad": {
-      "fetched": 1,
+      "fetched": 0,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 292,
-    "candidates": 188,
-    "rejected": 104
+    "fetched": 281,
+    "candidates": 164,
+    "rejected": 117
   },
   "timings": {
     "excel": 1.0,
-    "total": 134.2
+    "total": 88.1
   }
 }
