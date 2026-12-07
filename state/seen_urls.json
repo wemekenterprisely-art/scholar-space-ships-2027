@@ -2193,7 +2193,7 @@
   },
   "bb4e3bc60bfe": {
     "url": "https://erasmus-plus.ec.europa.eu/pt-pt/opportunities",
-    "first_seen": "2026-09-25T04:14:33+00:00"
+    "first_seen": "2026-12-07T14:51:29+00:00"
   },
   "5dd92066afc6": {
     "url": "https://erasmus-plus.ec.europa.eu/hu/opportunities",
@@ -2237,11 +2237,11 @@
   },
   "427d8c40bfc3": {
     "url": "https://www.chevening.org/scholarships/find-a-course/",
-    "first_seen": "2026-09-26T04:13:53+00:00"
+    "first_seen": "2026-12-07T14:51:29+00:00"
   },
   "d4cd006450b9": {
     "url": "https://www.chevening.org/fellowships/find-a-programme/",
-    "first_seen": "2026-09-13T05:11:20+00:00"
+    "first_seen": "2026-12-07T14:51:29+00:00"
   },
   "fa43e205c0da": {
     "url": "https://www.chevening.org/scholarships/who-can-apply/",
@@ -2261,7 +2261,7 @@
   },
   "8ca673d3af94": {
     "url": "https://www.chevening.org/fellowships/host-a-fellowship/",
-    "first_seen": "2026-09-13T05:11:20+00:00"
+    "first_seen": "2026-12-07T14:51:29+00:00"
   },
   "7667b0d2fb42": {
     "url": "https://www.chevening.org/impact/areas-of-impact/",
@@ -3093,7 +3093,7 @@
   },
   "5acfc6defbd3": {
     "url": "https://opportunitiescorners.com/purdue-university-summer-fellowship-2027/",
-    "first_seen": "2026-11-21T12:17:03+00:00"
+    "first_seen": "2026-12-07T14:51:29+00:00"
   },
   "032f408ef559": {
     "url": "https://opportunitiescorners.com/korean-winter-culture-camp-2027/",
@@ -3574,5 +3574,25 @@
   "8998b1573006": {
     "url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
     "first_seen": "2026-12-06T12:59:39+00:00"
+  },
+  "0241ed9ccbfa": {
+    "url": "https://www.scholars4dev.com/australia-scholarships/",
+    "first_seen": "2026-12-07T14:51:29+00:00"
+  },
+  "e16e5763775b": {
+    "url": "https://www.scholars4dev.com/kaist-undergraduate-scholarships-for-international-students/",
+    "first_seen": "2026-12-07T14:51:29+00:00"
+  },
+  "a2ffb153f4df": {
+    "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+    "first_seen": "2026-12-07T14:51:29+00:00"
+  },
+  "69e6e535eb5b": {
+    "url": "https://www.chevening.org/celebrating-40-years/",
+    "first_seen": "2026-12-07T14:51:29+00:00"
+  },
+  "41613bc51764": {
+    "url": "https://www.scholars4dev.com/iro-doctoral-scholarships-for-developing-countries/",
+    "first_seen": "2026-12-07T14:51:29+00:00"
   }
 }
