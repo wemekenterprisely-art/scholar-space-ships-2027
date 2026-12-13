@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 284,
-    "candidates": 234,
-    "rejected": 50
+    "fetched": 285,
+    "candidates": 224,
+    "rejected": 61
   },
   "timings": {
     "excel": 1.0,
-    "total": 112.3
+    "total": 103.2
   }
 }
