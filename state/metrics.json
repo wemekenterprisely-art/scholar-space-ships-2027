@@ -71,7 +71,7 @@
       "errors": 0
     },
     "daad": {
-      "fetched": 0,
+      "fetched": 1,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 285,
-    "candidates": 224,
-    "rejected": 61
+    "fetched": 284,
+    "candidates": 219,
+    "rejected": 65
   },
   "timings": {
     "excel": 1.0,
-    "total": 103.2
+    "total": 116.7
   }
 }
