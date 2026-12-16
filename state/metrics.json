@@ -46,7 +46,7 @@
       "errors": 0
     },
     "linkedin-jobs": {
-      "fetched": 20,
+      "fetched": 10,
       "matches": 0,
       "errors": 0
     },
@@ -76,7 +76,7 @@
       "errors": 0
     },
     "chevening": {
-      "fetched": 55,
+      "fetched": 0,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 284,
-    "candidates": 205,
-    "rejected": 79
+    "fetched": 248,
+    "candidates": 155,
+    "rejected": 93
   },
   "timings": {
     "excel": 1.0,
-    "total": 103.2
+    "total": 113.0
   }
 }
