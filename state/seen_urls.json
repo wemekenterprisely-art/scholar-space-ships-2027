@@ -2173,11 +2173,11 @@
   },
   "d91f0509c451": {
     "url": "https://erasmus-plus.ec.europa.eu/sk/opportunities",
-    "first_seen": "2026-12-05T13:03:47+00:00"
+    "first_seen": "2026-12-20T09:59:14+00:00"
   },
   "9fee113de685": {
     "url": "https://www.chevening.org/resource-hub/",
-    "first_seen": "2026-12-06T12:59:39+00:00"
+    "first_seen": "2026-12-20T09:59:14+00:00"
   },
   "0c11417e6b58": {
     "url": "https://www.chevening.org/resource-hub/guidance/",
@@ -2189,7 +2189,7 @@
   },
   "4bacbd436819": {
     "url": "https://erasmus-plus.ec.europa.eu/lt/opportunities",
-    "first_seen": "2026-12-05T13:03:47+00:00"
+    "first_seen": "2026-12-20T09:59:14+00:00"
   },
   "bb4e3bc60bfe": {
     "url": "https://erasmus-plus.ec.europa.eu/pt-pt/opportunities",
@@ -2197,7 +2197,7 @@
   },
   "5dd92066afc6": {
     "url": "https://erasmus-plus.ec.europa.eu/hu/opportunities",
-    "first_seen": "2026-12-05T13:03:47+00:00"
+    "first_seen": "2026-12-20T09:59:14+00:00"
   },
   "b06d6999d915": {
     "url": "https://erasmus-plus.ec.europa.eu/lv/opportunities",
@@ -2213,7 +2213,7 @@
   },
   "f1ff66361814": {
     "url": "https://erasmus-plus.ec.europa.eu/sl/opportunities",
-    "first_seen": "2026-12-05T13:03:47+00:00"
+    "first_seen": "2026-12-20T09:59:14+00:00"
   },
   "43683adef51c": {
     "url": "https://www.daad.de/en/the-daad/who-we-are/strategy-2030/",
@@ -3738,5 +3738,21 @@
   "cc5480d2d30a": {
     "url": "https://scholarshiproar.com/woodrow-wilson-center-fellowship/",
     "first_seen": "2026-12-19T09:55:18+00:00"
+  },
+  "8b501934214f": {
+    "url": "https://scholarshiproar.com/maria-goeppert-mayer-fellowship/",
+    "first_seen": "2026-12-20T09:59:14+00:00"
+  },
+  "f03996e1ebd8": {
+    "url": "https://scholarshiproar.com/maastricht-university-scholarship/",
+    "first_seen": "2026-12-20T09:59:14+00:00"
+  },
+  "359fd22fcdf8": {
+    "url": "https://scholarshiproar.com/seattle-university-scholarships/",
+    "first_seen": "2026-12-20T09:59:14+00:00"
+  },
+  "7d1cd6ac1347": {
+    "url": "https://scholarshiproar.com/fulbright-egyptian-student-program/",
+    "first_seen": "2026-12-20T09:59:14+00:00"
   }
 }
