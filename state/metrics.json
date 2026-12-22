@@ -16,7 +16,7 @@
       "errors": 0
     },
     "opportunitydesk": {
-      "fetched": 0,
+      "fetched": 10,
       "matches": 0,
       "errors": 0
     },
@@ -46,7 +46,7 @@
       "errors": 0
     },
     "linkedin-jobs": {
-      "fetched": 40,
+      "fetched": 20,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 292,
-    "candidates": 167,
-    "rejected": 125
+    "fetched": 280,
+    "candidates": 278,
+    "rejected": 2
   },
   "timings": {
     "excel": 1.0,
-    "total": 205.5
+    "total": 149.2
   }
 }
