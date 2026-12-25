@@ -8,13 +8,13 @@
   "sources_up": 10,
   "sources_total": 20,
   "funnel": {
-    "fetched": 286,
-    "candidates": 257,
-    "rejected": 29
+    "fetched": 287,
+    "candidates": 247,
+    "rejected": 40
   },
   "timings": {
     "excel": 1.0,
-    "total": 72.9
+    "total": 100.0
   },
-  "generated_at": "2026-12-24T11:17:15.066790+00:00"
+  "generated_at": "2026-12-25T11:25:33.202815+00:00"
 }
