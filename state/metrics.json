@@ -46,7 +46,7 @@
       "errors": 0
     },
     "linkedin-jobs": {
-      "fetched": 30,
+      "fetched": 40,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 297,
-    "candidates": 246,
-    "rejected": 51
+    "fetched": 307,
+    "candidates": 243,
+    "rejected": 64
   },
   "timings": {
     "excel": 1.0,
-    "total": 109.8
+    "total": 129.8
   }
 }
