@@ -1,20 +1,20 @@
 {
   "status": "healthy",
   "health_score": 80,
-  "total_fetched": 360,
+  "total_fetched": 370,
   "total_matches": 0,
   "total_errors": 0,
   "avg_latency_ms": 0,
-  "sources_up": 9,
+  "sources_up": 10,
   "sources_total": 20,
   "funnel": {
-    "fetched": 264,
-    "candidates": 160,
-    "rejected": 104
+    "fetched": 274,
+    "candidates": 157,
+    "rejected": 117
   },
   "timings": {
     "excel": 1.0,
-    "total": 130.9
+    "total": 110.2
   },
-  "generated_at": "2026-12-31T12:02:04.216739+00:00"
+  "generated_at": "2027-01-01T12:19:48.892859+00:00"
 }
