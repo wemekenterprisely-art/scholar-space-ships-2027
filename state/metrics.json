@@ -46,7 +46,7 @@
       "errors": 0
     },
     "linkedin-jobs": {
-      "fetched": 10,
+      "fetched": 20,
       "matches": 0,
       "errors": 0
     },
@@ -61,7 +61,7 @@
       "errors": 0
     },
     "profellow": {
-      "fetched": 7,
+      "fetched": 0,
       "matches": 0,
       "errors": 0
     },
@@ -102,12 +102,12 @@
     }
   },
   "funnel": {
-    "fetched": 274,
-    "candidates": 157,
-    "rejected": 117
+    "fetched": 277,
+    "candidates": 151,
+    "rejected": 126
   },
   "timings": {
     "excel": 1.0,
-    "total": 110.2
+    "total": 265.3
   }
 }
