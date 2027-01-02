@@ -1,5 +1,784 @@
 [
   {
+    "id": "5dd92066afc6",
+    "title": "hu Hungarian",
+    "source": "erasmus",
+    "url": "https://erasmus-plus.ec.europa.eu/hu/opportunities",
+    "description": "hu Hungarian",
+    "country": "EU",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 95.0,
+    "ai_dims": {
+      "field_fit": 95,
+      "eligibility": 95,
+      "language": 95,
+      "funding": 95,
+      "deadline_urgency": 95
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 75.6,
+    "application_process": "the form please don’t forget the captcha thanks for your feedback köszönjük visszajelzését! örömmel vettük tudomásul, hogy oldalaink elnyerték az ön tetszését. kérjük, hogy a kedvelt oldalakat ossza meg barátaival és munkatársaival. kérdéseivel forduljon a europe direct ügyfélszolgálathoz . share this page eac footer helpful links hogyan lehet pályázni? erasmus+ and your data give feedback on this page gyakran ismételt kérdések (gyik) quick links mobility and learning agreements european youth p",
+    "deep_read": true,
+    "deep_read_data": {
+      "url": "https://erasmus-plus.ec.europa.eu/hu/opportunities",
+      "is_valid": true,
+      "title": "",
+      "description": "Az Erasmus+ által kínált lehetőségek - Erasmus+ Skip to main content Hungarian Select your language Bezárás EU official languages bg български es español cs Czech da dansk de Deutsch et eesti el ελληνικά en English fr français ga Irish hr hrvatski it Italian lv latviešu lt lietuvių hu Hungarian mt Maltese nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Menu Erasmus+ EU programme for education, training, youth and sport Bezárás You are here: Home Opportunities What's in it for me? Exchanges, placements, training programmes and more are possible when your school or training centre gains Erasmus+ funding. Give your feedback about this page 1. Hasznosnak találta ezt az oldalt? Yes Yes but No Mit talált hasznosnak ezen az oldalon? I was able to browse with assistive technologies I found what I was looking for Easy to read and understand Up to date page Useful related content Easy to share Kérjük, indokolja választását. Mi volt a fő probléma? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Az oldal tartalma hibásan van lefordítva Page does not display correctly Can't filter results Not mobile friendly Please explain your choice What is the problem? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Translation problem Page does not display correctly Can't filter results Not mobile friendly Kérjük, írja le a problémát az alábbi mezőben. Please reply to the questions above to submit the form Please don’t forget the captcha Thanks for your feedback Köszönjük visszajelzését! Örömmel vettük tudomásul, hogy oldalaink elnyerték az Ön tetszését. Kérjük, hogy a kedvelt oldalakat ossza meg barátaival és munkatársaival. Kérdéseivel forduljon a Europe Direct ügyfélszolgálathoz . Share this page EAC Footer Helpful links Hogyan lehet pályázni? E",
+      "country": "",
+      "level": "Master",
+      "funding": "Unknown",
+      "deadline": "",
+      "eligibility": "",
+      "requirements": "",
+      "application_process": "the form please don’t forget the captcha thanks for your feedback köszönjük visszajelzését! örömmel vettük tudomásul, hogy oldalaink elnyerték az ön tetszését. kérjük, hogy a kedvelt oldalakat ossza meg barátaival és munkatársaival. kérdéseivel forduljon a europe direct ügyfélszolgálathoz . share this page eac footer helpful links hogyan lehet pályázni? erasmus+ and your data give feedback on this page gyakran ismételt kérdések (gyik) quick links mobility and learning agreements european youth p",
+      "contact": "",
+      "dates_found": []
+    },
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "9fee113de685",
+    "title": "Chevening: Resource Hub",
+    "source": "chevening",
+    "url": "https://www.chevening.org/resource-hub/",
+    "description": "Resource Hub",
+    "country": "UK",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 95.0,
+    "ai_dims": {
+      "field_fit": 95,
+      "eligibility": 95,
+      "language": 95,
+      "funding": 95,
+      "deadline_urgency": 95
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 75.6,
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "0653ff4aaa27",
+    "title": "nl Nederlands",
+    "source": "erasmus",
+    "url": "https://erasmus-plus.ec.europa.eu/nl/opportunities",
+    "description": "nl Nederlands",
+    "country": "EU",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 90.0,
+    "ai_dims": {
+      "field_fit": 90,
+      "eligibility": 90,
+      "language": 90,
+      "funding": 90,
+      "deadline_urgency": 90
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 72.6,
+    "application_process": "the form please don’t forget the captcha thanks for your feedback bedankt voor je feedback wat fijn dat u tevreden bent. deel de pagina's die u de moeite waard vindt, met vrienden en collega's. heeft u nog vragen, neem dan contact op met europe direct . share this page eac footer helpful links hoe aanvragen? erasmus+ and your data give feedback on this page veelgestelde vragen quick links mobiliteits- en leerovereenkomsten european youth portal contact contact points erasmus+ deze site wordt beh",
+    "deep_read": true,
+    "deep_read_data": {
+      "url": "https://erasmus-plus.ec.europa.eu/nl/opportunities",
+      "is_valid": true,
+      "title": "",
+      "description": "Mogelijkheden in het kader van Erasmus+ - Erasmus+ Skip to main content Nederlands Select your language Sluiten EU official languages bg български es español cs Czech da dansk de Deutsch et eesti el ελληνικά en English fr français ga Irish hr hrvatski it Italian lv latviešu lt lietuvių hu Hungarian mt Maltese nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Menu Erasmus+ EU programme for education, training, youth and sport Sluiten U bent hier: Home Opportunities What's in it for me? Exchanges, placements, training programmes and more are possible when your school or training centre gains Erasmus+ funding. Give your feedback about this page 1. Vond u deze pagina nuttig? Yes Yes but No Wat vond u nuttig? I was able to browse with assistive technologies I found what I was looking for Easy to read and understand Up to date page Useful related content Easy to share Licht uw keuze toe. Wat was het belangrijkste probleem? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Slechte vertaling Page does not display correctly Can't filter results Not mobile friendly Please explain your choice What is the problem? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Translation problem Page does not display correctly Can't filter results Not mobile friendly Licht uw probleem in het vak hieronder toe Please reply to the questions above to submit the form Please don’t forget the captcha Thanks for your feedback Bedankt voor je feedback Wat fijn dat u tevreden bent. Deel de pagina's die u de moeite waard vindt, met vrienden en collega's. Heeft u nog vragen, neem dan contact op met Europe direct . Share this page EAC Footer Helpful links Hoe aanvragen? Erasmus+ and your data Give feedback on this page Veelgestelde vragen Quick links Mobiliteits- e",
+      "country": "",
+      "level": "Master",
+      "funding": "Unknown",
+      "deadline": "",
+      "eligibility": "",
+      "requirements": "",
+      "application_process": "the form please don’t forget the captcha thanks for your feedback bedankt voor je feedback wat fijn dat u tevreden bent. deel de pagina's die u de moeite waard vindt, met vrienden en collega's. heeft u nog vragen, neem dan contact op met europe direct . share this page eac footer helpful links hoe aanvragen? erasmus+ and your data give feedback on this page veelgestelde vragen quick links mobiliteits- en leerovereenkomsten european youth portal contact contact points erasmus+ deze site wordt beh",
+      "contact": "",
+      "dates_found": []
+    },
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "0c11417e6b58",
+    "title": "Chevening: Application guidance",
+    "source": "chevening",
+    "url": "https://www.chevening.org/resource-hub/guidance/",
+    "description": "Application guidance",
+    "country": "UK",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 90.0,
+    "ai_dims": {
+      "field_fit": 90,
+      "eligibility": 90,
+      "language": 90,
+      "funding": 90,
+      "deadline_urgency": 90
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 72.6,
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "3500f030374a",
+    "title": "Chevening: Scholar support",
+    "source": "chevening",
+    "url": "https://www.chevening.org/resource-hub/scholar-support/",
+    "description": "Scholar support",
+    "country": "UK",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 90.0,
+    "ai_dims": {
+      "field_fit": 90,
+      "eligibility": 90,
+      "language": 90,
+      "funding": 90,
+      "deadline_urgency": 90
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 72.6,
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "53a1b2c5819e",
+    "title": "Chevening: Scholarships",
+    "source": "chevening",
+    "url": "https://www.chevening.org/scholarships/",
+    "description": "Scholarships",
+    "country": "UK",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 90.0,
+    "ai_dims": {
+      "field_fit": 90,
+      "eligibility": 90,
+      "language": 90,
+      "funding": 90,
+      "deadline_urgency": 90
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 72.6,
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "7b095f739d10",
+    "title": "el ελληνικά",
+    "source": "erasmus",
+    "url": "https://erasmus-plus.ec.europa.eu/el/opportunities",
+    "description": "el ελληνικά",
+    "country": "EU",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 89.5,
+    "ai_dims": {
+      "field_fit": 85,
+      "eligibility": 90,
+      "language": 95,
+      "funding": 90,
+      "deadline_urgency": 90
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 72.3,
+    "application_process": "the form please don’t forget the captcha thanks for your feedback σας ευχαριστούμε για τα σχόλιά σας. χαιρόμαστε που η εμπειρία σας ήταν θετική. μην ξεχάσετε να μοιραστείτε τις σελίδες που σας άρεσαν με τους φίλους και τους συναδέλφους σας. αν θέλετε να υποβάλετε ερωτήσεις, παρακαλούμε να επικοινωνήσετε με το europe direct . share this page eac footer helpful links πώς να υποβάλετε αίτηση erasmus+ and your data give feedback on this page συχνές ερωτήσεις quick links mobility and learning agreeme",
+    "deep_read": true,
+    "deep_read_data": {
+      "url": "https://erasmus-plus.ec.europa.eu/el/opportunities",
+      "is_valid": true,
+      "title": "",
+      "description": "Ευκαιρίες στο πλαίσιο του Erasmus+ - Erasmus+ Skip to main content ελληνικά Select your language κλείσιμο EU official languages bg български es español cs Czech da dansk de Deutsch et eesti el ελληνικά en English fr français ga Irish hr hrvatski it Italian lv latviešu lt lietuvių hu Hungarian mt Maltese nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Menu Erasmus+ EU programme for education, training, youth and sport κλείσιμο You are here: Home Opportunities What's in it for me? Exchanges, placements, training programmes and more are possible when your school or training centre gains Erasmus+ funding. Give your feedback about this page 1. Βρήκατε χρήσιμη αυτή τη σελίδα; Yes Yes but No Τι βρήκατε χρήσιμο; I was able to browse with assistive technologies I found what I was looking for Easy to read and understand Up to date page Useful related content Easy to share Αιτιολογήστε την επιλογή σας. Ποιο ήταν το κύριο ζήτημα; Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Μεταφραστικό πρόβλημα Page does not display correctly Can't filter results Not mobile friendly Please explain your choice What is the problem? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Translation problem Page does not display correctly Can't filter results Not mobile friendly Περιγράψτε το πρόβλημα στο παρακάτω πλαίσιο Please reply to the questions above to submit the form Please don’t forget the captcha Thanks for your feedback Σας ευχαριστούμε για τα σχόλιά σας. Χαιρόμαστε που η εμπειρία σας ήταν θετική. Μην ξεχάσετε να μοιραστείτε τις σελίδες που σας άρεσαν με τους φίλους και τους συναδέλφους σας. Αν θέλετε να υποβάλετε ερωτήσεις, παρακαλούμε να επικοινωνήσετε με το Europe direct . Share this page EAC Footer Helpful links Πώς να υποβάλετε αίτηση Erasmu",
+      "country": "",
+      "level": "Master",
+      "funding": "Unknown",
+      "deadline": "",
+      "eligibility": "",
+      "requirements": "",
+      "application_process": "the form please don’t forget the captcha thanks for your feedback σας ευχαριστούμε για τα σχόλιά σας. χαιρόμαστε που η εμπειρία σας ήταν θετική. μην ξεχάσετε να μοιραστείτε τις σελίδες που σας άρεσαν με τους φίλους και τους συναδέλφους σας. αν θέλετε να υποβάλετε ερωτήσεις, παρακαλούμε να επικοινωνήσετε με το europe direct . share this page eac footer helpful links πώς να υποβάλετε αίτηση erasmus+ and your data give feedback on this page συχνές ερωτήσεις quick links mobility and learning agreeme",
+      "contact": "",
+      "dates_found": []
+    },
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "d28a32560202",
+    "title": "Chevening: Why study in the UK?",
+    "source": "chevening",
+    "url": "https://www.chevening.org/scholarships/why-study-in-the-uk/",
+    "description": "Why study in the UK?",
+    "country": "UK",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 88.8,
+    "ai_dims": {
+      "field_fit": 90,
+      "eligibility": 85,
+      "language": 90,
+      "funding": 90,
+      "deadline_urgency": 90
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 71.9,
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "d91f0509c451",
+    "title": "sk slovenčina",
+    "source": "erasmus",
+    "url": "https://erasmus-plus.ec.europa.eu/sk/opportunities",
+    "description": "sk slovenčina",
+    "country": "EU",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 86.0,
+    "ai_dims": {
+      "field_fit": 85,
+      "eligibility": 90,
+      "language": 80,
+      "funding": 90,
+      "deadline_urgency": 85
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 70.2,
+    "application_process": "the form please don’t forget the captcha thanks for your feedback ďakujeme vám za spätnú väzbu. sme radi, že vaša skúsenosť bola pozitívna. o stránkach, ktoré sa vám páčia, dajte vedieť aj svojim priateľom a kolegom. ak potrebujete položiť otázku, kontaktujte službu europe direct . share this page eac footer helpful links ako podať žiadosť erasmus+ and your data give feedback on this page časté otázky quick links mobility and learning agreements european youth portal contact contact points erasm",
+    "deep_read": true,
+    "deep_read_data": {
+      "url": "https://erasmus-plus.ec.europa.eu/sk/opportunities",
+      "is_valid": true,
+      "title": "",
+      "description": "Príležitosti v rámci programu Erasmus+ - Erasmus+ Skip to main content slovenčina Select your language Zatvoriť EU official languages bg български es español cs Czech da dansk de Deutsch et eesti el ελληνικά en English fr français ga Irish hr hrvatski it Italian lv latviešu lt lietuvių hu Hungarian mt Maltese nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Menu Erasmus+ EU programme for education, training, youth and sport Zatvoriť You are here: Home Opportunities What's in it for me? Exchanges, placements, training programmes and more are possible when your school or training centre gains Erasmus+ funding. Give your feedback about this page 1. Považujete túto stránku za užitočnú? Yes Yes but No Čo bolo pre vás prínosom? I was able to browse with assistive technologies I found what I was looking for Easy to read and understand Up to date page Useful related content Easy to share Vysvetlite svoj výber. Aký bol hlavný problém? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Problém pri preklade Page does not display correctly Can't filter results Not mobile friendly Please explain your choice What is the problem? Accessibility barriers I didn't find what I was looking for Difficult to read and understand Broken link Incomplete information Missing information Translation problem Page does not display correctly Can't filter results Not mobile friendly Opíšte problém v políčku uvedenom nižšie Please reply to the questions above to submit the form Please don’t forget the captcha Thanks for your feedback Ďakujeme vám za spätnú väzbu. Sme radi, že vaša skúsenosť bola pozitívna. O stránkach, ktoré sa vám páčia, dajte vedieť aj svojim priateľom a kolegom. Ak potrebujete položiť otázku, kontaktujte službu Europe direct . Share this page EAC Footer Helpful links Ako podať žiadosť Erasmus+ and your data Give feedback on this page Čas",
+      "country": "",
+      "level": "Master",
+      "funding": "Unknown",
+      "deadline": "",
+      "eligibility": "",
+      "requirements": "",
+      "application_process": "the form please don’t forget the captcha thanks for your feedback ďakujeme vám za spätnú väzbu. sme radi, že vaša skúsenosť bola pozitívna. o stránkach, ktoré sa vám páčia, dajte vedieť aj svojim priateľom a kolegom. ak potrebujete položiť otázku, kontaktujte službu europe direct . share this page eac footer helpful links ako podať žiadosť erasmus+ and your data give feedback on this page časté otázky quick links mobility and learning agreements european youth portal contact contact points erasm",
+      "contact": "",
+      "dates_found": []
+    },
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "46e0c9c6e4a4",
+    "title": "Chevening: Alumni resources",
+    "source": "chevening",
+    "url": "https://www.chevening.org/resource-hub/alumni/",
+    "description": "Alumni resources",
+    "country": "UK",
+    "deadline": "",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.75,
+      "scam_flags": [],
+      "legit_signals": [
+        "Known scholarship provider"
+      ],
+      "recommendation": "LIKELY LEGITIMATE - Proceed with application",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.25
+    },
+    "ai_overall": 85.0,
+    "ai_dims": {
+      "field_fit": 85,
+      "eligibility": 85,
+      "language": 85,
+      "funding": 85,
+      "deadline_urgency": 85
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 69.6,
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
+    "id": "1ba8c640215f",
+    "title": "MBZUAI Research Internship 2027 in UAE (Fully Funded)",
+    "source": "opportunitiescorners",
+    "url": "https://opportunitiescorners.com/mbzuai-research-internship-2027/",
+    "description": "MBZUAI Research Internship 2027 in UAE (Fully Funded)",
+    "country": "UAE",
+    "deadline": "28th February 2027",
+    "funding": "Fully Funded",
+    "level": "postgrad",
+    "field": "",
+    "posted_at": "",
+    "keywords": [],
+    "all_tags": [],
+    "english_requirement": "unknown",
+    "libya_eligible": null,
+    "funding_label": "Fully Funded",
+    "level_kind": "postgrad",
+    "deadline_days": null,
+    "field_fit_det": 0,
+    "det_score": 46.5,
+    "det_dims": {
+      "field_fit": 0,
+      "eligibility": 70,
+      "language": 60,
+      "funding": 100,
+      "deadline": 50
+    },
+    "notes": [
+      "Not mentioned - verify",
+      "Nationality not mentioned - verify",
+      "No deadline found"
+    ],
+    "rejected": false,
+    "reject_reasons": [],
+    "verification": {
+      "is_legitimate": true,
+      "confidence_score": 0.5,
+      "scam_flags": [],
+      "legit_signals": [],
+      "recommendation": "UNCERTAIN - Verify additional details before applying",
+      "scam_ratio": 0.0,
+      "legit_ratio": 0.0
+    },
+    "ai_overall": 78.0,
+    "ai_dims": {
+      "field_fit": 90,
+      "eligibility": 80,
+      "language": 80,
+      "funding": 100,
+      "deadline_urgency": 0
+    },
+    "ai_verdict": "PASS",
+    "rules_applied": [
+      "field-anchor"
+    ],
+    "final_score": 65.4,
+    "eligibility": "of the mbzuai internship the internship is open to all nationals. undergraduate students in stem-related majors who have completed at least three years of their studies and have a cgpa of 3.5 (on a 4.0 scale) or equivalent. these students must be enrolled in their final semester of studies (fall or later) after participating in the ugrip. a letter issued by the university registrar confirming your enrolment status, admission date, program duration, and expected graduation date. a detailed transc",
+    "requirements": "of the mbzuai internship the internship is open to all nationals. undergraduate students in stem-related majors who have completed at least three years of their studies and have a cgpa of 3.5 (on a 4.0 scale) or equivalent. these students must be enrolled in their final semester of studies (fall or later) after participating in the ugrip. a letter issued by the university registrar confirming your enrolment status, admission date, program duration, and expected graduation date. a detailed transc",
+    "application_process": "for the mbzuai undergraduate summer research internship program (ugrip) 2027? submit the complete online application through the online application form by the submission deadline, and with full and valid documentation will be evaluated. the official link is below. for more fully funded internships all over the world, kindly check out the internship category . apply for the mbzuai ugrip internship muhammad saim rasheed https://opportunitiescorners.com/ as opportunities corners founder, my name i",
+    "contact": "Email: opportunitiescorners.com@gmail.com",
+    "deep_read": true,
+    "deep_read_data": {
+      "url": "https://opportunitiescorners.com/mbzuai-research-internship-2027/",
+      "is_valid": true,
+      "title": "",
+      "description": "MBZUAI Research Internship 2027 in UAE (Fully Funded) Facebook Instagram Linkedin Telegram X Youtube Home Scholarships Bachelor, Master, PhD Scholarships Scholarships in Australia Scholarships in Canada Scholarships in China Scholarships in Europe Scholarships in Japan Middle East Scholarships Scholarships in Singapore Scholarships in South Korea Scholarships in USA Scholarships in UK Scholarship Guidelines Internships Exchange Programs Online Courses Conferences Fellowships Other Opportunities Competitions Trainings Search Sign in Welcome! Log into your account your username your password Forgot your password? Get help Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Opportunities Corners Home Scholarships Bachelor, Master, PhD Scholarships Scholarships in Australia Scholarships in Canada Scholarships in China Scholarships in Europe Scholarships in Japan Middle East Scholarships Scholarships in Singapore Scholarships in South Korea Scholarships in USA Scholarships in UK Scholarship Guidelines Internships Exchange Programs Online Courses Conferences Fellowships Other Opportunities Competitions Trainings Home Internships MBZUAI Research Internship 2027 in UAE (Fully Funded) MBZUAI Research Internship 2027 in UAE (Fully Funded) By Muhammad Saim Rasheed - January 1, 2027 One of the highest-paid internships in the UAE has been announced. Applications are now open for the MBZUAI Research Internship 2027 . The MBZUAI Internship is a fantastic opportunity to take your career to the next level. The four-week summer research internship program at the Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi campus, invites students from the UAE and from all other countries to work on research projects, build a network, and receive mentorship from the MBZUAI graduate students and faculty. The MBZUAI UGRIP is full of fun and includes social activities and trips to Downtown Abu Dhabi and Dubai. It is a fully funded i",
+      "country": "USA",
+      "level": "PhD",
+      "funding": "Fully Funded",
+      "deadline": "28th February 2027",
+      "eligibility": "of the mbzuai internship the internship is open to all nationals. undergraduate students in stem-related majors who have completed at least three years of their studies and have a cgpa of 3.5 (on a 4.0 scale) or equivalent. these students must be enrolled in their final semester of studies (fall or later) after participating in the ugrip. a letter issued by the university registrar confirming your enrolment status, admission date, program duration, and expected graduation date. a detailed transc",
+      "requirements": "of the mbzuai internship the internship is open to all nationals. undergraduate students in stem-related majors who have completed at least three years of their studies and have a cgpa of 3.5 (on a 4.0 scale) or equivalent. these students must be enrolled in their final semester of studies (fall or later) after participating in the ugrip. a letter issued by the university registrar confirming your enrolment status, admission date, program duration, and expected graduation date. a detailed transc",
+      "application_process": "for the mbzuai undergraduate summer research internship program (ugrip) 2027? submit the complete online application through the online application form by the submission deadline, and with full and valid documentation will be evaluated. the official link is below. for more fully funded internships all over the world, kindly check out the internship category . apply for the mbzuai ugrip internship muhammad saim rasheed https://opportunitiescorners.com/ as opportunities corners founder, my name i",
+      "contact": "Email: opportunitiescorners.com@gmail.com",
+      "dates_found": []
+    },
+    "first_seen": "2027-01-02T11:12:03+00:00",
+    "date": "2027-01-02",
+    "applied": false
+  },
+  {
     "id": "ed562f6a4d92",
     "title": "VBC Summer School 2027 in Austria (Fully Funded)",
     "source": "opportunitiescorners",
